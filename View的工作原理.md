@@ -2,7 +2,7 @@
 
 - View的绘制流程由performTraversals开始，通过measure, layout, draw三个过程将View绘制出来
 
-[](https://raw.githubusercontent.com/fuxuanyang11/ReadingNotes/master/app/src/main/res/drawable/performTraversals.jpg)
+![performTraversals工作流程图](https://raw.githubusercontent.com/fuxuanyang11/ReadingNotes/master/app/src/main/res/drawable/performTraversals.jpg)
 
 1. measure过程决定View的宽高,通过getMeasureWidth 和 getMeasureHeight 获取宽高。
 2. layout过程决定View的坐标,通过getTop, getBottom, getLeft, getRight获取顶点坐标，
@@ -18,7 +18,7 @@
 - EXACTLY:父容器已经检测出View所需的精确大小，这个时候View的最终大小就是SpecSize所判定的值。
             对应match_parent和具体的数值
 - AT_MOST:父容器指定了一个可用大小即SpecSize，View的大小不能大于这个值。对应wrap_content.
-[MeasureSpec创建规则](https://raw.githubusercontent.com/fuxuanyang11/ReadingNotes/master/app/src/main/res/drawable/MeasureSpec.jpg)
+![MeasureSpec创建规则](https://raw.githubusercontent.com/fuxuanyang11/ReadingNotes/master/app/src/main/res/drawable/MeasureSpec.jpg)
 
 ##### View的Measure过程
 - 继承View的自定义控件需要重写onMeasure方法并设置wrap_content时的自身大小，否则在布局中使用wrap_content
